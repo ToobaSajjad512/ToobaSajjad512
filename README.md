@@ -1,16 +1,28 @@
-## Hi there 👋
+👋 Hi, I'm Tooba Sajjad!
 
-<!--
-**ToobaSajjad512/ToobaSajjad512** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Student | Aspiring Software Developer
 
-Here are some ideas to get you started:
+🌸 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 💻 Passionate about programming and technology.
+- 🌱 Currently learning Python, Java and C#.
+- 🚀 Exploring software development.
+- 📚 Always learning and improving my skills.
+
+🛠️ Technologies & Skills
+
+- 🐍 Python
+- ☕ Java
+- 💜 C#
+- 🌐 HTML & CSS
+- 🗄️ MySQL
+
+🎯 My Goal
+
+To become a professional software developer and create meaningful projects.
+
+✨ My Motto
+
+"Keep Learning, Keep Growing, Keep Coding!"
+
+Thanks for visiting my profile! ❤️
